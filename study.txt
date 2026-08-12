@@ -1,5 +1,11 @@
 Hi, it's me Ibriza 
 It's my first time using github
 So, i think github interesting
-
-i think, i should start with studying numpy, because it's important to calculate a numeric
+my plan study it's not difficult. it's divided into several parts, namely
+1. branch
+  - you can use this if you aren't sure your code
+2. commit
+  - commit used to save your work, but remember there still a history record
+3. pull
+  - this is used to merge your branch
+4. i think, lastly i should studying numpy, because it's important to calculate a numeric
